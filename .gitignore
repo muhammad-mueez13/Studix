@@ -1,11 +1,24 @@
-**/.env
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
 **/.venv/
 **/venv/
-**/node_modules/
 **/__pycache__/
-**/*.pyc
-**/*.db
-**/*.sqlite3
+**/*.py[cod]
 **/.pytest_cache/
-**/.vercel/
+**/.coverage
+
+# Local databases
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Node/Vite
+**/node_modules/
 **/dist/
+
+# Deployment/tooling
+**/.vercel/
